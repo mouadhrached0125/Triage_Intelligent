@@ -1,0 +1,22 @@
+
+# Environnement Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# MLflow
+mlflow.db
+mlruns/
+mlartifacts/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Fichiers temporaires
+*.log
+.DS_Store
+/models
