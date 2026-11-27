@@ -1,0 +1,24 @@
+Best parameters:
+{'classifier__C': 8, 'tfidf__max_features': 50000, 'tfidf__ngram_range': (1, 2)}
+
+CV Macro F1: 0.5948
+Test Accuracy: 0.6902
+Test Macro F1: 0.6891
+Test Weighted F1: 0.6901
+
+                                 precision    recall  f1-score   support
+
+           Billing and Payments       0.86      0.79      0.82       270
+               Customer Service       0.59      0.65      0.62       409
+                General Inquiry       0.78      0.57      0.66        37
+                Human Resources       0.81      0.61      0.70        57
+                     IT Support       0.62      0.60      0.61       322
+                Product Support       0.67      0.64      0.66       522
+          Returns and Exchanges       0.75      0.58      0.66       137
+            Sales and Pre-Sales       0.65      0.60      0.62        82
+Service Outages and Maintenance       0.82      0.81      0.81       116
+              Technical Support       0.70      0.77      0.73       795
+
+                       accuracy                           0.69      2747
+                      macro avg       0.73      0.66      0.69      2747
+                   weighted avg       0.69      0.69      0.69      2747

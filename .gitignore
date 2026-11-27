@@ -20,3 +20,12 @@ mlartifacts/
 *.log
 .DS_Store
 /models
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated notebook artifacts
+notebooks/models/
+notebooks/reports/

@@ -1,0 +1,18 @@
+Best model: LinearSVC
+
+                                 precision    recall  f1-score   support
+
+           Billing and Payments       0.83      0.79      0.81       270
+               Customer Service       0.57      0.65      0.61       409
+                General Inquiry       0.72      0.57      0.64        37
+                Human Resources       0.65      0.63      0.64        57
+                     IT Support       0.57      0.57      0.57       322
+                Product Support       0.65      0.59      0.62       522
+          Returns and Exchanges       0.66      0.59      0.63       137
+            Sales and Pre-Sales       0.54      0.68      0.60        82
+Service Outages and Maintenance       0.70      0.85      0.77       116
+              Technical Support       0.71      0.69      0.70       795
+
+                       accuracy                           0.66      2747
+                      macro avg       0.66      0.66      0.66      2747
+                   weighted avg       0.66      0.66      0.66      2747
